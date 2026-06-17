@@ -1,0 +1,5 @@
+docs
+.atl
+opencode.json
+.env
+services/openrouter-config.local.js

@@ -1,0 +1,17 @@
+export const icons = {
+  add: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14"/><path d="M5 12h14"/></svg>',
+  bell: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18 8a6 6 0 1 0-12 0c0 7-3 7-3 9h18c0-2-3-2-3-9Z"/><path d="M13.7 21a2 2 0 0 1-3.4 0"/></svg>',
+  card: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7.5A2.5 2.5 0 0 1 6.5 5h11A2.5 2.5 0 0 1 20 7.5v9a2.5 2.5 0 0 1-2.5 2.5h-11A2.5 2.5 0 0 1 4 16.5v-9Z"/><path d="M4 9h16"/><path d="M8 15h4"/></svg>',
+  close: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>',
+  dollar: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v18"/><path d="M17 7.5c-.7-1-2.1-1.8-4-1.8-2.3 0-4 1.1-4 2.9 0 4.2 8.3 1.9 8.3 6.2 0 1.8-1.7 3.5-4.9 3.5-2.2 0-3.9-.8-4.9-2.1"/></svg>',
+  eye: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12s3.5-6 9-6 9 6 9 6-3.5 6-9 6-9-6-9-6Z"/><path d="M12 15.5a3.5 3.5 0 1 0 0-7 3.5 3.5 0 0 0 0 7Z"/></svg>',
+  fingerprint: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 11v2.5a6.5 6.5 0 0 1-2.2 4.9"/><path d="M16.3 17.8A10.8 10.8 0 0 0 17 13.5V11a5 5 0 0 0-10 0v1.5"/><path d="M8.4 21A9.8 9.8 0 0 0 12 13.5V11"/><path d="M20 13.5V11a8 8 0 0 0-16 0v1"/><path d="M4 16.5A12.5 12.5 0 0 1 3.8 14"/><path d="M18.6 21A14 14 0 0 0 20 13.5"/><path d="M6.5 4.2A8 8 0 0 1 12 2.8c4.4 0 8 3.6 8 8"/></svg>',
+  lock: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 11V8a5 5 0 0 1 10 0v3"/><path d="M5 11h14v9H5z"/><path d="M12 15v2"/></svg>',
+  headphones: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a7 7 0 0 0-7 7v3a4 4 0 0 0 4 4h1v-6H7v-1a5 5 0 0 1 10 0v1h-3v6h1a4 4 0 0 0 4-4v-3a7 7 0 0 0-7-7Z"/><path d="M10 21h4"/></svg>',
+  login: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 3h4a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2h-4"/><path d="m10 17 5-5-5-5"/><path d="M15 12H3"/></svg>',
+  logout: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"/><path d="m16 17 5-5-5-5"/><path d="M21 12H9"/></svg>',
+  restore: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12a9 9 0 1 0 3-6.7"/><path d="M3 4v6h6"/></svg>',
+  send: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M22 2 11 13"/><path d="m22 2-7 20-4-9-9-4 20-7Z"/></svg>',
+  shield: '<svg viewBox="0 0 32 32" role="img"><path d="M16 3 27 7.7v7.7c0 6.7-4.5 11.3-11 13.6C9.5 26.7 5 22.1 5 15.4V7.7L16 3Z"/><path d="M11 16.5 14.4 20 21.5 12.7"/></svg>',
+  spark: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 3 1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8L12 3Z"/><path d="m19 15 .8 2.2L22 18l-2.2.8L19 21l-.8-2.2L16 18l2.2-.8L19 15Z"/></svg>',
+};
